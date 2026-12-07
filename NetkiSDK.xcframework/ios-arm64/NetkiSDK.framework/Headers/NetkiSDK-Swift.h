@@ -583,6 +583,7 @@ SWIFT_CLASS_NAMED("IdentityEntity")
 @property (nonatomic) BOOL isPhoneValidated;
 @property (nonatomic, copy) NSString * _Nullable lastName;
 @property (nonatomic, copy) NSString * _Nullable lat;
+@property (nonatomic, copy) NSString * _Nullable locationStatus;
 @property (nonatomic, copy) NSString * _Nullable lon;
 @property (nonatomic, copy) NSString * _Nullable medicalLicense;
 @property (nonatomic, copy) NSString * _Nullable middleName;

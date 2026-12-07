@@ -175,6 +175,7 @@ public enum ErrorType : Swift.String, Swift.Codable {
   case USER_CANCEL_IDENTIFICATION
   case TRANSACTION_NOT_FOUND
   case CONFIGURATION_ERROR
+  case CAMERA_PERMISSION_DENIED
   case UNEXPECTED_ERROR
   public init?(rawValue: Swift.String)
   public typealias RawValue = Swift.String
@@ -1251,6 +1252,10 @@ extension NetkiSDK.IdentityEntity {
     @objc set
   }
   @objc @NSManaged dynamic public var lat: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var locationStatus: Swift.String? {
     @objc get
     @objc set
   }

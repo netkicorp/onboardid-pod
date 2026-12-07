@@ -21086,13 +21086,6 @@
       },
       {
         "kind": "Import",
-        "name": "CoreLocation",
-        "printedName": "CoreLocation",
-        "declKind": "Import",
-        "moduleName": "NetkiSDK"
-      },
-      {
-        "kind": "Import",
         "name": "Photos",
         "printedName": "Photos",
         "declKind": "Import",
@@ -53327,6 +53320,43 @@
           },
           {
             "kind": "Var",
+            "name": "CAMERA_PERMISSION_DENIED",
+            "printedName": "CAMERA_PERMISSION_DENIED",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.ErrorType.Type) -> NetkiSDK.ErrorType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ErrorType",
+                    "printedName": "NetkiSDK.ErrorType",
+                    "usr": "s:8NetkiSDK9ErrorTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.ErrorType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ErrorType",
+                        "printedName": "NetkiSDK.ErrorType",
+                        "usr": "s:8NetkiSDK9ErrorTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK9ErrorTypeO24CAMERA_PERMISSION_DENIEDyA2CmF",
+            "mangledName": "$s8NetkiSDK9ErrorTypeO24CAMERA_PERMISSION_DENIEDyA2CmF",
+            "moduleName": "NetkiSDK"
+          },
+          {
+            "kind": "Var",
             "name": "UNEXPECTED_ERROR",
             "printedName": "UNEXPECTED_ERROR",
             "children": [
@@ -67426,6 +67456,82 @@
         "children": [
           {
             "kind": "Var",
+            "name": "REQUESTING_CAMERA_PERMISSION",
+            "printedName": "REQUESTING_CAMERA_PERMISSION",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.IdentificationStatus.Type) -> NetkiSDK.IdentificationStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IdentificationStatus",
+                    "printedName": "NetkiSDK.IdentificationStatus",
+                    "usr": "s:8NetkiSDK20IdentificationStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.IdentificationStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IdentificationStatus",
+                        "printedName": "NetkiSDK.IdentificationStatus",
+                        "usr": "s:8NetkiSDK20IdentificationStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK20IdentificationStatusO28REQUESTING_CAMERA_PERMISSIONyA2CmF",
+            "mangledName": "$s8NetkiSDK20IdentificationStatusO28REQUESTING_CAMERA_PERMISSIONyA2CmF",
+            "moduleName": "NetkiSDK",
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "REQUESTING_LOCATION_PERMISSION",
+            "printedName": "REQUESTING_LOCATION_PERMISSION",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.IdentificationStatus.Type) -> NetkiSDK.IdentificationStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "IdentificationStatus",
+                    "printedName": "NetkiSDK.IdentificationStatus",
+                    "usr": "s:8NetkiSDK20IdentificationStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.IdentificationStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "IdentificationStatus",
+                        "printedName": "NetkiSDK.IdentificationStatus",
+                        "usr": "s:8NetkiSDK20IdentificationStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK20IdentificationStatusO30REQUESTING_LOCATION_PERMISSIONyA2CmF",
+            "mangledName": "$s8NetkiSDK20IdentificationStatusO30REQUESTING_LOCATION_PERMISSIONyA2CmF",
+            "moduleName": "NetkiSDK",
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Var",
             "name": "DISPLAYING_INSTRUCTIONS",
             "printedName": "DISPLAYING_INSTRUCTIONS",
             "children": [
@@ -67460,7 +67566,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO23DISPLAYING_INSTRUCTIONSyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO23DISPLAYING_INSTRUCTIONSyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 0
+            "fixedbinaryorder": 2
           },
           {
             "kind": "Var",
@@ -67498,7 +67604,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO17CAPTURING_PICTUREyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO17CAPTURING_PICTUREyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 1
+            "fixedbinaryorder": 3
           },
           {
             "kind": "Var",
@@ -67536,7 +67642,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO23POST_PROCESSING_PICTUREyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO23POST_PROCESSING_PICTUREyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 2
+            "fixedbinaryorder": 4
           },
           {
             "kind": "Var",
@@ -67574,7 +67680,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO18SCANNING_EPASSPORTyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO18SCANNING_EPASSPORTyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 3
+            "fixedbinaryorder": 5
           },
           {
             "kind": "Var",
@@ -67612,7 +67718,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO17REVIEWING_PICTUREyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO17REVIEWING_PICTUREyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 4
+            "fixedbinaryorder": 6
           },
           {
             "kind": "Var",
@@ -67650,7 +67756,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO19VALIDATING_LIVENESSyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO19VALIDATING_LIVENESSyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 5
+            "fixedbinaryorder": 7
           },
           {
             "kind": "Var",
@@ -67688,7 +67794,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO18UPLOADING_PICTURESyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO18UPLOADING_PICTURESyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 6
+            "fixedbinaryorder": 8
           },
           {
             "kind": "Var",
@@ -67726,7 +67832,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO4DONEyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO4DONEyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 7
+            "fixedbinaryorder": 9
           },
           {
             "kind": "Var",
@@ -67764,7 +67870,7 @@
             "usr": "s:8NetkiSDK20IdentificationStatusO9CANCELLEDyA2CmF",
             "mangledName": "$s8NetkiSDK20IdentificationStatusO9CANCELLEDyA2CmF",
             "moduleName": "NetkiSDK",
-            "fixedbinaryorder": 8
+            "fixedbinaryorder": 10
           },
           {
             "kind": "Function",
@@ -69447,62 +69553,6 @@
             ]
           },
           {
-            "kind": "Var",
-            "name": "body",
-            "printedName": "body",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "OpaqueTypeArchetype",
-                "printedName": "some SwiftUI.View",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "View",
-                    "printedName": "SwiftUI.View",
-                    "usr": "s:7SwiftUI4ViewP"
-                  }
-                ]
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:8NetkiSDK18IdentificationViewV4bodyQrvp",
-            "mangledName": "$s8NetkiSDK18IdentificationViewV4bodyQrvp",
-            "moduleName": "NetkiSDK",
-            "declAttributes": [
-              "Preconcurrency",
-              "Custom",
-              "AccessControl"
-            ],
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "OpaqueTypeArchetype",
-                    "printedName": "some SwiftUI.View",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "View",
-                        "printedName": "SwiftUI.View",
-                        "usr": "s:7SwiftUI4ViewP"
-                      }
-                    ]
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:8NetkiSDK18IdentificationViewV4bodyQrvg",
-                "mangledName": "$s8NetkiSDK18IdentificationViewV4bodyQrvg",
-                "moduleName": "NetkiSDK",
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init(idType:idCountry:transactionId:identificationDelegate:)",
@@ -69558,11 +69608,67 @@
             "usr": "s:8NetkiSDK18IdentificationViewV6idType0E7Country13transactionId22identificationDelegateAcA0iF0O_AA0iG0VSgSSSgAA0cK0_ptcfc",
             "mangledName": "$s8NetkiSDK18IdentificationViewV6idType0E7Country13transactionId22identificationDelegateAcA0iF0O_AA0iG0VSgSSSgAA0cK0_ptcfc",
             "moduleName": "NetkiSDK",
-            "implicit": true,
             "declAttributes": [
-              "Nonisolated"
+              "Preconcurrency",
+              "Custom"
             ],
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "body",
+            "printedName": "body",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "OpaqueTypeArchetype",
+                "printedName": "some SwiftUI.View",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "View",
+                    "printedName": "SwiftUI.View",
+                    "usr": "s:7SwiftUI4ViewP"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK18IdentificationViewV4bodyQrvp",
+            "mangledName": "$s8NetkiSDK18IdentificationViewV4bodyQrvp",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "OpaqueTypeArchetype",
+                    "printedName": "some SwiftUI.View",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "View",
+                        "printedName": "SwiftUI.View",
+                        "usr": "s:7SwiftUI4ViewP"
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK18IdentificationViewV4bodyQrvg",
+                "mangledName": "$s8NetkiSDK18IdentificationViewV4bodyQrvg",
+                "moduleName": "NetkiSDK",
+                "accessorKind": "get"
+              }
+            ]
           }
         ],
         "declKind": "Struct",
@@ -69626,6 +69732,13 @@
             "mangledName": "$ss8SendableP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "AVFoundation",
+        "printedName": "AVFoundation",
+        "declKind": "Import",
+        "moduleName": "NetkiSDK"
       },
       {
         "kind": "Import",
@@ -69840,6 +69953,40 @@
           },
           {
             "kind": "Var",
+            "name": "$__lazy_storage_$_locationCollector",
+            "printedName": "$__lazy_storage_$_locationCollector",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LocationCollector?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationCollector",
+                    "printedName": "NetkiSDK.LocationCollector",
+                    "usr": "c:@M@NetkiSDK@objc(cs)LocationCollector"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK23IdentificationViewModelC35$__lazy_storage_$_locationCollector33_25563CDEB468A70CBE2D65F4785077F5LLAA08LocationI0CSgvp",
+            "mangledName": "$s8NetkiSDK23IdentificationViewModelC35$__lazy_storage_$_locationCollector33_25563CDEB468A70CBE2D65F4785077F5LLAA08LocationI0CSgvp",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 7,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
             "name": "flowUseCase",
             "printedName": "flowUseCase",
             "children": [
@@ -69869,7 +70016,7 @@
               "AccessControl",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 7,
+            "fixedbinaryorder": 8,
             "isLet": true,
             "hasStorage": true
           },
@@ -70021,7 +70168,7 @@
               "Final",
               "HasStorage"
             ],
-            "fixedbinaryorder": 8,
+            "fixedbinaryorder": 9,
             "hasStorage": true
           },
           {
@@ -70148,7 +70295,7 @@
               "Final",
               "HasStorage"
             ],
-            "fixedbinaryorder": 9,
+            "fixedbinaryorder": 10,
             "hasStorage": true
           },
           {
@@ -70400,7 +70547,133 @@
               "Final",
               "HasStorage"
             ],
-            "fixedbinaryorder": 10,
+            "fixedbinaryorder": 11,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "locationAuthorizationResolved",
+            "printedName": "locationAuthorizationResolved",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK23IdentificationViewModelC29locationAuthorizationResolvedSbvp",
+            "mangledName": "$s8NetkiSDK23IdentificationViewModelC29locationAuthorizationResolvedSbvp",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "Final",
+              "ProjectedValueProperty",
+              "SetterAccess",
+              "Custom"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK23IdentificationViewModelC29locationAuthorizationResolvedSbvg",
+                "mangledName": "$s8NetkiSDK23IdentificationViewModelC29locationAuthorizationResolvedSbvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "$locationAuthorizationResolved",
+            "printedName": "$locationAuthorizationResolved",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Publisher",
+                "printedName": "Combine.Published<Swift.Bool>.Publisher",
+                "usr": "s:7Combine9PublishedV9PublisherV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK23IdentificationViewModelC30$locationAuthorizationResolved7Combine9PublishedV9PublisherVySb_Gvp",
+            "mangledName": "$s8NetkiSDK23IdentificationViewModelC30$locationAuthorizationResolved7Combine9PublishedV9PublisherVySb_Gvp",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "declAttributes": [
+              "Final"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Publisher",
+                    "printedName": "Combine.Published<Swift.Bool>.Publisher",
+                    "usr": "s:7Combine9PublishedV9PublisherV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK23IdentificationViewModelC30$locationAuthorizationResolved7Combine9PublishedV9PublisherVySb_Gvg",
+                "mangledName": "$s8NetkiSDK23IdentificationViewModelC30$locationAuthorizationResolved7Combine9PublishedV9PublisherVySb_Gvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "_locationAuthorizationResolved",
+            "printedName": "_locationAuthorizationResolved",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Published",
+                "printedName": "Combine.Published<Swift.Bool>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:7Combine9PublishedV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK23IdentificationViewModelC30_locationAuthorizationResolved33_25563CDEB468A70CBE2D65F4785077F5LL7Combine9PublishedVySbGvp",
+            "mangledName": "$s8NetkiSDK23IdentificationViewModelC30_locationAuthorizationResolved33_25563CDEB468A70CBE2D65F4785077F5LL7Combine9PublishedVySbGvp",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 12,
             "hasStorage": true
           },
           {
@@ -70475,6 +70748,69 @@
             "mangledName": "$s8NetkiSDK23IdentificationViewModelC6idType11transaction16pictureProcessor03nfcJ022transactionsRepository28buildRequiredPicturesUseCase04flowqR0AcA02IdG0O_AA11TransactionVAA07PictureJ0CAA03NfcJ0_pAA012TransactionsM8Protocol_pAA05BuildopqrY0_pAA0c4FlowqrY0_pSgtcfc",
             "moduleName": "NetkiSDK",
             "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "requestCameraPermission",
+            "printedName": "requestCameraPermission()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK23IdentificationViewModelC23requestCameraPermissionyyYaF",
+            "mangledName": "$s8NetkiSDK23IdentificationViewModelC23requestCameraPermissionyyYaF",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "Final",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "requestOptionalLocationPermission",
+            "printedName": "requestOptionalLocationPermission()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK23IdentificationViewModelC33requestOptionalLocationPermissionyyF",
+            "mangledName": "$s8NetkiSDK23IdentificationViewModelC33requestOptionalLocationPermissionyyF",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "Final",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "collectLocationIfAuthorized",
+            "printedName": "collectLocationIfAuthorized()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK23IdentificationViewModelC27collectLocationIfAuthorizedyyF",
+            "mangledName": "$s8NetkiSDK23IdentificationViewModelC27collectLocationIfAuthorizedyyF",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "Final",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
           },
           {
             "kind": "Function",
@@ -70779,7 +71115,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 11,
+            "fixedbinaryorder": 13,
             "hasStorage": true
           },
           {
@@ -71194,7 +71530,7 @@
               "Final",
               "HasStorage"
             ],
-            "fixedbinaryorder": 12,
+            "fixedbinaryorder": 14,
             "hasStorage": true
           },
           {
@@ -94432,20 +94768,28 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Double",
-                "printedName": "Swift.Double",
-                "usr": "s:Sd"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:8NetkiSDK8LocationV8latitudeSdvp",
-            "mangledName": "$s8NetkiSDK8LocationV8latitudeSdvp",
+            "usr": "s:8NetkiSDK8LocationV8latitudeSSSgvp",
+            "mangledName": "$s8NetkiSDK8LocationV8latitudeSSSgvp",
             "moduleName": "NetkiSDK",
             "declAttributes": [
+              "HasInitialValue",
               "HasStorage"
             ],
             "fixedbinaryorder": 0,
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -94455,20 +94799,84 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Double",
-                    "printedName": "Swift.Double",
-                    "usr": "s:Sd"
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:8NetkiSDK8LocationV8latitudeSdvg",
-                "mangledName": "$s8NetkiSDK8LocationV8latitudeSdvg",
+                "usr": "s:8NetkiSDK8LocationV8latitudeSSSgvg",
+                "mangledName": "$s8NetkiSDK8LocationV8latitudeSSSgvg",
                 "moduleName": "NetkiSDK",
                 "implicit": true,
                 "declAttributes": [
                   "Transparent"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LocationV8latitudeSSSgvs",
+                "mangledName": "$s8NetkiSDK8LocationV8latitudeSSSgvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LocationV8latitudeSSSgvM",
+                "mangledName": "$s8NetkiSDK8LocationV8latitudeSSSgvM",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
               }
             ]
           },
@@ -94479,20 +94887,28 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Double",
-                "printedName": "Swift.Double",
-                "usr": "s:Sd"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Var",
-            "usr": "s:8NetkiSDK8LocationV9longitudeSdvp",
-            "mangledName": "$s8NetkiSDK8LocationV9longitudeSdvp",
+            "usr": "s:8NetkiSDK8LocationV9longitudeSSSgvp",
+            "mangledName": "$s8NetkiSDK8LocationV9longitudeSSSgvp",
             "moduleName": "NetkiSDK",
             "declAttributes": [
+              "HasInitialValue",
               "HasStorage"
             ],
             "fixedbinaryorder": 1,
-            "isLet": true,
             "hasStorage": true,
             "accessors": [
               {
@@ -94502,27 +94918,186 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Double",
-                    "printedName": "Swift.Double",
-                    "usr": "s:Sd"
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:8NetkiSDK8LocationV9longitudeSdvg",
-                "mangledName": "$s8NetkiSDK8LocationV9longitudeSdvg",
+                "usr": "s:8NetkiSDK8LocationV9longitudeSSSgvg",
+                "mangledName": "$s8NetkiSDK8LocationV9longitudeSSSgvg",
                 "moduleName": "NetkiSDK",
                 "implicit": true,
                 "declAttributes": [
                   "Transparent"
                 ],
                 "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LocationV9longitudeSSSgvs",
+                "mangledName": "$s8NetkiSDK8LocationV9longitudeSSSgvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LocationV9longitudeSSSgvM",
+                "mangledName": "$s8NetkiSDK8LocationV9longitudeSSSgvM",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "status",
+            "printedName": "status",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK8LocationV6statusSSvp",
+            "mangledName": "$s8NetkiSDK8LocationV6statusSSvp",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 2,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LocationV6statusSSvg",
+                "mangledName": "$s8NetkiSDK8LocationV6statusSSvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LocationV6statusSSvs",
+                "mangledName": "$s8NetkiSDK8LocationV6statusSSvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LocationV6statusSSvM",
+                "mangledName": "$s8NetkiSDK8LocationV6statusSSvM",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
               }
             ]
           },
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(latitude:longitude:)",
+            "printedName": "init(latitude:longitude:status:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -94532,20 +95107,64 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "Double",
-                "printedName": "Swift.Double",
-                "usr": "s:Sd"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
-                "name": "Double",
-                "printedName": "Swift.Double",
-                "usr": "s:Sd"
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "hasDefaultArg": true,
+                "usr": "s:SS"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:8NetkiSDK8LocationV8latitude9longitudeACSd_Sdtcfc",
-            "mangledName": "$s8NetkiSDK8LocationV8latitude9longitudeACSd_Sdtcfc",
+            "usr": "s:8NetkiSDK8LocationV8latitude9longitude6statusACSSSg_AGSStcfc",
+            "mangledName": "$s8NetkiSDK8LocationV8latitude9longitude6statusACSSSg_AGSStcfc",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Location",
+                "printedName": "NetkiSDK.Location",
+                "usr": "s:8NetkiSDK8LocationV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8NetkiSDK8LocationVACycfc",
+            "mangledName": "$s8NetkiSDK8LocationVACycfc",
             "moduleName": "NetkiSDK",
             "implicit": true,
             "init_kind": "Designated"
@@ -94620,6 +95239,1022 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "CoreLocation",
+        "printedName": "CoreLocation",
+        "declKind": "Import",
+        "moduleName": "NetkiSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "NetkiSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "NetkiSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LocationCollector",
+        "printedName": "LocationCollector",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "transactionsRepository",
+            "printedName": "transactionsRepository",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "TransactionsRepositoryProtocol",
+                "printedName": "any NetkiSDK.TransactionsRepositoryProtocol",
+                "usr": "s:8NetkiSDK30TransactionsRepositoryProtocolP"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC22transactionsRepository33_45025E72618170D93F4B915036C5A8E4LLAA012TransactionsF8Protocol_pvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC22transactionsRepository33_45025E72618170D93F4B915036C5A8E4LLAA012TransactionsF8Protocol_pvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "errorLogger",
+            "printedName": "errorLogger",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ErrorLoggerProtocol",
+                "printedName": "any NetkiSDK.ErrorLoggerProtocol",
+                "usr": "s:8NetkiSDK19ErrorLoggerProtocolP"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC11errorLogger33_45025E72618170D93F4B915036C5A8E4LLAA05ErrorF8Protocol_pvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC11errorLogger33_45025E72618170D93F4B915036C5A8E4LLAA05ErrorF8Protocol_pvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 1,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "locationManager",
+            "printedName": "locationManager",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CLLocationManager",
+                "printedName": "CoreLocation.CLLocationManager",
+                "usr": "c:objc(cs)CLLocationManager"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC15locationManager33_45025E72618170D93F4B915036C5A8E4LLSo010CLLocationF0Cvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC15locationManager33_45025E72618170D93F4B915036C5A8E4LLSo010CLLocationF0Cvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "hasUsageDescription",
+            "printedName": "hasUsageDescription",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC19hasUsageDescription33_45025E72618170D93F4B915036C5A8E4LLSbvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC19hasUsageDescription33_45025E72618170D93F4B915036C5A8E4LLSbvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 3,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "TAG",
+            "printedName": "TAG",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC3TAG33_45025E72618170D93F4B915036C5A8E4LLSSvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC3TAG33_45025E72618170D93F4B915036C5A8E4LLSSvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 4,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "logger",
+            "printedName": "logger",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Logger",
+                "printedName": "os.Logger",
+                "usr": "s:2os6LoggerV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC6logger33_45025E72618170D93F4B915036C5A8E4LL2os6LoggerVvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC6logger33_45025E72618170D93F4B915036C5A8E4LL2os6LoggerVvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 5,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "requestRequired",
+            "printedName": "requestRequired",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC15requestRequired33_45025E72618170D93F4B915036C5A8E4LLSbvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC15requestRequired33_45025E72618170D93F4B915036C5A8E4LLSbvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 6,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "collected",
+            "printedName": "collected",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC9collected33_45025E72618170D93F4B915036C5A8E4LLSbvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC9collected33_45025E72618170D93F4B915036C5A8E4LLSbvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 7,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "authorizationRequested",
+            "printedName": "authorizationRequested",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC22authorizationRequested33_45025E72618170D93F4B915036C5A8E4LLSbvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC22authorizationRequested33_45025E72618170D93F4B915036C5A8E4LLSbvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 8,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "onAuthorizationResolved",
+            "printedName": "onAuthorizationResolved",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "(() -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "() -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC23onAuthorizationResolved33_45025E72618170D93F4B915036C5A8E4LLyycSgvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC23onAuthorizationResolved33_45025E72618170D93F4B915036C5A8E4LLyycSgvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 9,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "timeout",
+            "printedName": "timeout",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Dispatch.DispatchWorkItem?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "DispatchWorkItem",
+                    "printedName": "Dispatch.DispatchWorkItem",
+                    "usr": "s:8Dispatch0A8WorkItemC"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK17LocationCollectorC7timeout33_45025E72618170D93F4B915036C5A8E4LL8Dispatch0M8WorkItemCSgvp",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC7timeout33_45025E72618170D93F4B915036C5A8E4LL8Dispatch0M8WorkItemCSgvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 10,
+            "hasStorage": true
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(transactionsRepository:errorLogger:locationManager:hasUsageDescription:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationCollector",
+                "printedName": "NetkiSDK.LocationCollector",
+                "usr": "c:@M@NetkiSDK@objc(cs)LocationCollector"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "TransactionsRepositoryProtocol",
+                "printedName": "any NetkiSDK.TransactionsRepositoryProtocol",
+                "hasDefaultArg": true,
+                "usr": "s:8NetkiSDK30TransactionsRepositoryProtocolP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ErrorLoggerProtocol",
+                "printedName": "any NetkiSDK.ErrorLoggerProtocol",
+                "hasDefaultArg": true,
+                "usr": "s:8NetkiSDK19ErrorLoggerProtocolP"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CLLocationManager",
+                "printedName": "CoreLocation.CLLocationManager",
+                "hasDefaultArg": true,
+                "usr": "c:objc(cs)CLLocationManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "hasDefaultArg": true,
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8NetkiSDK17LocationCollectorC22transactionsRepository11errorLogger15locationManager19hasUsageDescriptionAcA012TransactionsF8Protocol_p_AA05ErrorhO0_pSo010CLLocationJ0CSbtcfc",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC22transactionsRepository11errorLogger15locationManager19hasUsageDescriptionAcA012TransactionsF8Protocol_p_AA05ErrorhO0_pSo010CLLocationJ0CSbtcfc",
+            "moduleName": "NetkiSDK",
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "start",
+            "printedName": "start(onAuthorizationResolved:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "() -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "hasDefaultArg": true
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK17LocationCollectorC5start23onAuthorizationResolvedyyyc_tF",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC5start23onAuthorizationResolvedyyyc_tF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "collectIfAuthorized",
+            "printedName": "collectIfAuthorized()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK17LocationCollectorC19collectIfAuthorizedyyF",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC19collectIfAuthorizedyyF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationCollector",
+                "printedName": "NetkiSDK.LocationCollector",
+                "usr": "c:@M@NetkiSDK@objc(cs)LocationCollector"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@NetkiSDK@objc(cs)LocationCollector(im)init",
+            "mangledName": "$s8NetkiSDK17LocationCollectorCACycfc",
+            "moduleName": "NetkiSDK",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "init",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "locationManagerDidChangeAuthorization",
+            "printedName": "locationManagerDidChangeAuthorization(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CLLocationManager",
+                "printedName": "CoreLocation.CLLocationManager",
+                "usr": "c:objc(cs)CLLocationManager"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@NetkiSDK@objc(cs)LocationCollector(im)locationManagerDidChangeAuthorization:",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC37locationManagerDidChangeAuthorizationyySo010CLLocationF0CF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "objc_name": "locationManagerDidChangeAuthorization:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "locationManager",
+            "printedName": "locationManager(_:didUpdateLocations:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CLLocationManager",
+                "printedName": "CoreLocation.CLLocationManager",
+                "usr": "c:objc(cs)CLLocationManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[CoreLocation.CLLocation]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CLLocation",
+                    "printedName": "CoreLocation.CLLocation",
+                    "usr": "c:objc(cs)CLLocation"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@NetkiSDK@objc(cs)LocationCollector(im)locationManager:didUpdateLocations:",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC15locationManager_18didUpdateLocationsySo010CLLocationF0C_SaySo0J0CGtF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "objc_name": "locationManager:didUpdateLocations:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "locationManager",
+            "printedName": "locationManager(_:didFailWithError:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CLLocationManager",
+                "printedName": "CoreLocation.CLLocationManager",
+                "usr": "c:objc(cs)CLLocationManager"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Error",
+                "printedName": "any Swift.Error",
+                "usr": "s:s5ErrorP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@CM@NetkiSDK@objc(cs)LocationCollector(im)locationManager:didFailWithError:",
+            "mangledName": "$s8NetkiSDK17LocationCollectorC15locationManager_16didFailWithErrorySo010CLLocationF0C_s0J0_ptF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "objc_name": "locationManager:didFailWithError:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@NetkiSDK@objc(cs)LocationCollector",
+        "mangledName": "$s8NetkiSDK17LocationCollectorC",
+        "moduleName": "NetkiSDK",
+        "isOpen": true,
+        "declAttributes": [
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "NetkiSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LocationStatus",
+        "printedName": "LocationStatus",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "collected",
+            "printedName": "collected",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.LocationStatus.Type) -> NetkiSDK.LocationStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationStatus",
+                    "printedName": "NetkiSDK.LocationStatus",
+                    "usr": "s:8NetkiSDK14LocationStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.LocationStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LocationStatus",
+                        "printedName": "NetkiSDK.LocationStatus",
+                        "usr": "s:8NetkiSDK14LocationStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK14LocationStatusO9collectedyA2CmF",
+            "mangledName": "$s8NetkiSDK14LocationStatusO9collectedyA2CmF",
+            "moduleName": "NetkiSDK",
+            "fixedbinaryorder": 0
+          },
+          {
+            "kind": "Var",
+            "name": "hostProvided",
+            "printedName": "hostProvided",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.LocationStatus.Type) -> NetkiSDK.LocationStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationStatus",
+                    "printedName": "NetkiSDK.LocationStatus",
+                    "usr": "s:8NetkiSDK14LocationStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.LocationStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LocationStatus",
+                        "printedName": "NetkiSDK.LocationStatus",
+                        "usr": "s:8NetkiSDK14LocationStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK14LocationStatusO12hostProvidedyA2CmF",
+            "mangledName": "$s8NetkiSDK14LocationStatusO12hostProvidedyA2CmF",
+            "moduleName": "NetkiSDK",
+            "fixedbinaryorder": 1
+          },
+          {
+            "kind": "Var",
+            "name": "denied",
+            "printedName": "denied",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.LocationStatus.Type) -> NetkiSDK.LocationStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationStatus",
+                    "printedName": "NetkiSDK.LocationStatus",
+                    "usr": "s:8NetkiSDK14LocationStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.LocationStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LocationStatus",
+                        "printedName": "NetkiSDK.LocationStatus",
+                        "usr": "s:8NetkiSDK14LocationStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK14LocationStatusO6deniedyA2CmF",
+            "mangledName": "$s8NetkiSDK14LocationStatusO6deniedyA2CmF",
+            "moduleName": "NetkiSDK",
+            "fixedbinaryorder": 2
+          },
+          {
+            "kind": "Var",
+            "name": "unavailable",
+            "printedName": "unavailable",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.LocationStatus.Type) -> NetkiSDK.LocationStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationStatus",
+                    "printedName": "NetkiSDK.LocationStatus",
+                    "usr": "s:8NetkiSDK14LocationStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.LocationStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LocationStatus",
+                        "printedName": "NetkiSDK.LocationStatus",
+                        "usr": "s:8NetkiSDK14LocationStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK14LocationStatusO11unavailableyA2CmF",
+            "mangledName": "$s8NetkiSDK14LocationStatusO11unavailableyA2CmF",
+            "moduleName": "NetkiSDK",
+            "fixedbinaryorder": 3
+          },
+          {
+            "kind": "Var",
+            "name": "notRequested",
+            "printedName": "notRequested",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.LocationStatus.Type) -> NetkiSDK.LocationStatus",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationStatus",
+                    "printedName": "NetkiSDK.LocationStatus",
+                    "usr": "s:8NetkiSDK14LocationStatusO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.LocationStatus.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LocationStatus",
+                        "printedName": "NetkiSDK.LocationStatus",
+                        "usr": "s:8NetkiSDK14LocationStatusO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK14LocationStatusO12notRequestedyA2CmF",
+            "mangledName": "$s8NetkiSDK14LocationStatusO12notRequestedyA2CmF",
+            "moduleName": "NetkiSDK",
+            "fixedbinaryorder": 4
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK14LocationStatusO8rawValueSSvp",
+            "mangledName": "$s8NetkiSDK14LocationStatusO8rawValueSSvp",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK14LocationStatusO8rawValueSSvg",
+                "mangledName": "$s8NetkiSDK14LocationStatusO8rawValueSSvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LocationStatus?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LocationStatus",
+                    "printedName": "NetkiSDK.LocationStatus",
+                    "usr": "s:8NetkiSDK14LocationStatusO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8NetkiSDK14LocationStatusO8rawValueACSgSS_tcfc",
+            "mangledName": "$s8NetkiSDK14LocationStatusO8rawValueACSgSS_tcfc",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8NetkiSDK14LocationStatusO",
+        "mangledName": "$s8NetkiSDK14LocationStatusO",
+        "moduleName": "NetkiSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "enumRawTypeName": "String",
+        "isEnumExhaustive": true,
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
           },
           {
             "kind": "Conformance",
@@ -96361,6 +97996,13 @@
         "moduleName": "NetkiSDK"
       },
       {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "NetkiSDK"
+      },
+      {
         "kind": "TypeDecl",
         "name": "NavigationIdentification",
         "printedName": "NavigationIdentification",
@@ -96480,94 +98122,27 @@
           },
           {
             "kind": "Var",
-            "name": "presentationMode",
-            "printedName": "presentationMode",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Binding",
-                "printedName": "SwiftUI.Binding<SwiftUI.PresentationMode>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "PresentationMode",
-                    "printedName": "SwiftUI.PresentationMode",
-                    "usr": "s:7SwiftUI16PresentationModeV"
-                  }
-                ],
-                "usr": "s:7SwiftUI7BindingV"
-              }
-            ],
-            "declKind": "Var",
-            "usr": "s:8NetkiSDK24NavigationIdentificationV16presentationMode7SwiftUI7BindingVyAE012PresentationF0VGvp",
-            "mangledName": "$s8NetkiSDK24NavigationIdentificationV16presentationMode7SwiftUI7BindingVyAE012PresentationF0VGvp",
-            "moduleName": "NetkiSDK",
-            "declAttributes": [
-              "Preconcurrency",
-              "Custom",
-              "Custom"
-            ],
-            "accessors": [
-              {
-                "kind": "Accessor",
-                "name": "Get",
-                "printedName": "Get()",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Binding",
-                    "printedName": "SwiftUI.Binding<SwiftUI.PresentationMode>",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "PresentationMode",
-                        "printedName": "SwiftUI.PresentationMode",
-                        "usr": "s:7SwiftUI16PresentationModeV"
-                      }
-                    ],
-                    "usr": "s:7SwiftUI7BindingV"
-                  }
-                ],
-                "declKind": "Accessor",
-                "usr": "s:8NetkiSDK24NavigationIdentificationV16presentationMode7SwiftUI7BindingVyAE012PresentationF0VGvg",
-                "mangledName": "$s8NetkiSDK24NavigationIdentificationV16presentationMode7SwiftUI7BindingVyAE012PresentationF0VGvg",
-                "moduleName": "NetkiSDK",
-                "implicit": true,
-                "accessorKind": "get"
-              }
-            ]
-          },
-          {
-            "kind": "Var",
-            "name": "_presentationMode",
-            "printedName": "_presentationMode",
+            "name": "_scenePhase",
+            "printedName": "_scenePhase",
             "children": [
               {
                 "kind": "TypeNominal",
                 "name": "Environment",
-                "printedName": "SwiftUI.Environment<SwiftUI.Binding<SwiftUI.PresentationMode>>",
+                "printedName": "SwiftUI.Environment<SwiftUI.ScenePhase>",
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Binding",
-                    "printedName": "SwiftUI.Binding<SwiftUI.PresentationMode>",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "PresentationMode",
-                        "printedName": "SwiftUI.PresentationMode",
-                        "usr": "s:7SwiftUI16PresentationModeV"
-                      }
-                    ],
-                    "usr": "s:7SwiftUI7BindingV"
+                    "name": "ScenePhase",
+                    "printedName": "SwiftUI.ScenePhase",
+                    "usr": "s:7SwiftUI10ScenePhaseO"
                   }
                 ],
                 "usr": "s:7SwiftUI11EnvironmentV"
               }
             ],
             "declKind": "Var",
-            "usr": "s:8NetkiSDK24NavigationIdentificationV17_presentationMode33_E15BAD7C34436F31D0F327B30DBC9167LL7SwiftUI11EnvironmentVyAF7BindingVyAF012PresentationF0VGGvp",
-            "mangledName": "$s8NetkiSDK24NavigationIdentificationV17_presentationMode33_E15BAD7C34436F31D0F327B30DBC9167LL7SwiftUI11EnvironmentVyAF7BindingVyAF012PresentationF0VGGvp",
+            "usr": "s:8NetkiSDK24NavigationIdentificationV11_scenePhase33_E15BAD7C34436F31D0F327B30DBC9167LL7SwiftUI11EnvironmentVyAF05SceneF0OGvp",
+            "mangledName": "$s8NetkiSDK24NavigationIdentificationV11_scenePhase33_E15BAD7C34436F31D0F327B30DBC9167LL7SwiftUI11EnvironmentVyAF05SceneF0OGvp",
             "moduleName": "NetkiSDK",
             "implicit": true,
             "isInternal": true,
@@ -96578,6 +98153,41 @@
               "HasStorage"
             ],
             "fixedbinaryorder": 2,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "_hasAppeared",
+            "printedName": "_hasAppeared",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "State",
+                "printedName": "SwiftUI.State<Swift.Bool>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "usr": "s:7SwiftUI5StateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK24NavigationIdentificationV12_hasAppeared33_E15BAD7C34436F31D0F327B30DBC9167LL7SwiftUI5StateVySbGvp",
+            "mangledName": "$s8NetkiSDK24NavigationIdentificationV12_hasAppeared33_E15BAD7C34436F31D0F327B30DBC9167LL7SwiftUI5StateVySbGvp",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 3,
             "hasStorage": true
           },
           {
@@ -96634,7 +98244,7 @@
               "Custom",
               "HasStorage"
             ],
-            "fixedbinaryorder": 3,
+            "fixedbinaryorder": 4,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -96728,7 +98338,7 @@
               "Custom",
               "HasStorage"
             ],
-            "fixedbinaryorder": 4,
+            "fixedbinaryorder": 5,
             "isLet": true,
             "hasStorage": true,
             "accessors": [
@@ -96826,7 +98436,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(dismiss:presentationMode:onFinishSuccessful:onCancel:)",
+            "printedName": "init(dismiss:onFinishSuccessful:onCancel:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -96844,29 +98454,6 @@
                     "name": "DismissAction",
                     "printedName": "SwiftUI.DismissAction",
                     "usr": "s:7SwiftUI13DismissActionV"
-                  }
-                ],
-                "hasDefaultArg": true,
-                "usr": "s:7SwiftUI11EnvironmentV"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Environment",
-                "printedName": "SwiftUI.Environment<SwiftUI.Binding<SwiftUI.PresentationMode>>",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Binding",
-                    "printedName": "SwiftUI.Binding<SwiftUI.PresentationMode>",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "PresentationMode",
-                        "printedName": "SwiftUI.PresentationMode",
-                        "usr": "s:7SwiftUI16PresentationModeV"
-                      }
-                    ],
-                    "usr": "s:7SwiftUI7BindingV"
                   }
                 ],
                 "hasDefaultArg": true,
@@ -96931,8 +98518,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:8NetkiSDK24NavigationIdentificationV7dismiss16presentationMode18onFinishSuccessful0H6CancelAC7SwiftUI11EnvironmentVyAH13DismissActionVG_AJyAH7BindingVyAH012PresentationG0VGGySDySSypGSgcyAA10ResultInfoVctcfc",
-            "mangledName": "$s8NetkiSDK24NavigationIdentificationV7dismiss16presentationMode18onFinishSuccessful0H6CancelAC7SwiftUI11EnvironmentVyAH13DismissActionVG_AJyAH7BindingVyAH012PresentationG0VGGySDySSypGSgcyAA10ResultInfoVctcfc",
+            "usr": "s:8NetkiSDK24NavigationIdentificationV7dismiss18onFinishSuccessful0F6CancelAC7SwiftUI11EnvironmentVyAG13DismissActionVG_ySDySSypGSgcyAA10ResultInfoVctcfc",
+            "mangledName": "$s8NetkiSDK24NavigationIdentificationV7dismiss18onFinishSuccessful0F6CancelAC7SwiftUI11EnvironmentVyAG13DismissActionVG_ySDySSypGSgcyAA10ResultInfoVctcfc",
             "moduleName": "NetkiSDK",
             "implicit": true,
             "declAttributes": [
@@ -141549,22 +143136,14 @@
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "NetkiSDK.Location?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Location",
-                    "printedName": "NetkiSDK.Location",
-                    "usr": "s:8NetkiSDK8LocationV"
-                  }
-                ],
-                "usr": "s:Sq"
+                "name": "Location",
+                "printedName": "NetkiSDK.Location",
+                "usr": "s:8NetkiSDK8LocationV"
               }
             ],
             "declKind": "Var",
-            "usr": "s:8NetkiSDK19TransactionMetadataV8locationAA8LocationVSgvp",
-            "mangledName": "$s8NetkiSDK19TransactionMetadataV8locationAA8LocationVSgvp",
+            "usr": "s:8NetkiSDK19TransactionMetadataV8locationAA8LocationVvp",
+            "mangledName": "$s8NetkiSDK19TransactionMetadataV8locationAA8LocationVvp",
             "moduleName": "NetkiSDK",
             "declAttributes": [
               "HasInitialValue",
@@ -141580,22 +143159,14 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "NetkiSDK.Location?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Location",
-                        "printedName": "NetkiSDK.Location",
-                        "usr": "s:8NetkiSDK8LocationV"
-                      }
-                    ],
-                    "usr": "s:Sq"
+                    "name": "Location",
+                    "printedName": "NetkiSDK.Location",
+                    "usr": "s:8NetkiSDK8LocationV"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:8NetkiSDK19TransactionMetadataV8locationAA8LocationVSgvg",
-                "mangledName": "$s8NetkiSDK19TransactionMetadataV8locationAA8LocationVSgvg",
+                "usr": "s:8NetkiSDK19TransactionMetadataV8locationAA8LocationVvg",
+                "mangledName": "$s8NetkiSDK19TransactionMetadataV8locationAA8LocationVvg",
                 "moduleName": "NetkiSDK",
                 "implicit": true,
                 "declAttributes": [
@@ -141615,22 +143186,14 @@
                   },
                   {
                     "kind": "TypeNominal",
-                    "name": "Optional",
-                    "printedName": "NetkiSDK.Location?",
-                    "children": [
-                      {
-                        "kind": "TypeNominal",
-                        "name": "Location",
-                        "printedName": "NetkiSDK.Location",
-                        "usr": "s:8NetkiSDK8LocationV"
-                      }
-                    ],
-                    "usr": "s:Sq"
+                    "name": "Location",
+                    "printedName": "NetkiSDK.Location",
+                    "usr": "s:8NetkiSDK8LocationV"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:8NetkiSDK19TransactionMetadataV8locationAA8LocationVSgvs",
-                "mangledName": "$s8NetkiSDK19TransactionMetadataV8locationAA8LocationVSgvs",
+                "usr": "s:8NetkiSDK19TransactionMetadataV8locationAA8LocationVvs",
+                "mangledName": "$s8NetkiSDK19TransactionMetadataV8locationAA8LocationVvs",
                 "moduleName": "NetkiSDK",
                 "implicit": true,
                 "declAttributes": [
@@ -141650,8 +143213,8 @@
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:8NetkiSDK19TransactionMetadataV8locationAA8LocationVSgvM",
-                "mangledName": "$s8NetkiSDK19TransactionMetadataV8locationAA8LocationVSgvM",
+                "usr": "s:8NetkiSDK19TransactionMetadataV8locationAA8LocationVvM",
+                "mangledName": "$s8NetkiSDK19TransactionMetadataV8locationAA8LocationVvM",
                 "moduleName": "NetkiSDK",
                 "implicit": true,
                 "declAttributes": [
@@ -142710,18 +144273,10 @@
               },
               {
                 "kind": "TypeNominal",
-                "name": "Optional",
-                "printedName": "NetkiSDK.Location?",
-                "children": [
-                  {
-                    "kind": "TypeNominal",
-                    "name": "Location",
-                    "printedName": "NetkiSDK.Location",
-                    "usr": "s:8NetkiSDK8LocationV"
-                  }
-                ],
+                "name": "Location",
+                "printedName": "NetkiSDK.Location",
                 "hasDefaultArg": true,
-                "usr": "s:Sq"
+                "usr": "s:8NetkiSDK8LocationV"
               },
               {
                 "kind": "TypeNominal",
@@ -142813,8 +144368,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:8NetkiSDK19TransactionMetadataV7appName8platform0G7Version0ghF00eH05brand6device7display8hardware12manufacturer5model7product8location7sdkType012onboardidSdkH006bridgeH007hostAppF00vW2Id0vwH00J8Language010connectionR0ACSSSg_A11yA8LocationVSgS2SA4YS2Stcfc",
-            "mangledName": "$s8NetkiSDK19TransactionMetadataV7appName8platform0G7Version0ghF00eH05brand6device7display8hardware12manufacturer5model7product8location7sdkType012onboardidSdkH006bridgeH007hostAppF00vW2Id0vwH00J8Language010connectionR0ACSSSg_A11yA8LocationVSgS2SA4YS2Stcfc",
+            "usr": "s:8NetkiSDK19TransactionMetadataV7appName8platform0G7Version0ghF00eH05brand6device7display8hardware12manufacturer5model7product8location7sdkType012onboardidSdkH006bridgeH007hostAppF00vW2Id0vwH00J8Language010connectionR0ACSSSg_A11yA8LocationVS2SA4YS2Stcfc",
+            "mangledName": "$s8NetkiSDK19TransactionMetadataV7appName8platform0G7Version0ghF00eH05brand6device7display8hardware12manufacturer5model7product8location7sdkType012onboardidSdkH006bridgeH007hostAppF00vW2Id0vwH00J8Language010connectionR0ACSSSg_A11yA8LocationVS2SA4YS2Stcfc",
             "moduleName": "NetkiSDK",
             "implicit": true,
             "init_kind": "Designated"
@@ -144444,6 +145999,71 @@
           },
           {
             "kind": "Function",
+            "name": "storeLocationStatus",
+            "printedName": "storeLocationStatus(status:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LocationStatus",
+                "printedName": "NetkiSDK.LocationStatus",
+                "usr": "s:8NetkiSDK14LocationStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK27TransactionsLocalDataSourceC19storeLocationStatus6statusyAA0hI0O_tKF",
+            "mangledName": "$s8NetkiSDK27TransactionsLocalDataSourceC19storeLocationStatus6statusyAA0hI0O_tKF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getLocationStatus",
+            "printedName": "getLocationStatus()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationStatus",
+                "printedName": "NetkiSDK.LocationStatus",
+                "usr": "s:8NetkiSDK14LocationStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK27TransactionsLocalDataSourceC17getLocationStatusAA0hI0OyKF",
+            "mangledName": "$s8NetkiSDK27TransactionsLocalDataSourceC17getLocationStatusAA0hI0OyKF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "hasLocation",
+            "printedName": "hasLocation()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK27TransactionsLocalDataSourceC11hasLocationSbyKF",
+            "mangledName": "$s8NetkiSDK27TransactionsLocalDataSourceC11hasLocationSbyKF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "storeCountryCode",
             "printedName": "storeCountryCode(code:)",
             "children": [
@@ -145378,6 +146998,89 @@
             "declKind": "Func",
             "usr": "s:8NetkiSDK35TransactionsLocalDataSourceProtocolP13storeLocation3lat3lonySS_SStKF",
             "mangledName": "$s8NetkiSDK35TransactionsLocalDataSourceProtocolP13storeLocation3lat3lonySS_SStKF",
+            "moduleName": "NetkiSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : NetkiSDK.TransactionsLocalDataSourceProtocol>",
+            "sugared_genericSig": "<Self where Self : NetkiSDK.TransactionsLocalDataSourceProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "storeLocationStatus",
+            "printedName": "storeLocationStatus(status:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LocationStatus",
+                "printedName": "NetkiSDK.LocationStatus",
+                "usr": "s:8NetkiSDK14LocationStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK35TransactionsLocalDataSourceProtocolP19storeLocationStatus6statusyAA0iJ0O_tKF",
+            "mangledName": "$s8NetkiSDK35TransactionsLocalDataSourceProtocolP19storeLocationStatus6statusyAA0iJ0O_tKF",
+            "moduleName": "NetkiSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : NetkiSDK.TransactionsLocalDataSourceProtocol>",
+            "sugared_genericSig": "<Self where Self : NetkiSDK.TransactionsLocalDataSourceProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getLocationStatus",
+            "printedName": "getLocationStatus()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationStatus",
+                "printedName": "NetkiSDK.LocationStatus",
+                "usr": "s:8NetkiSDK14LocationStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK35TransactionsLocalDataSourceProtocolP17getLocationStatusAA0iJ0OyKF",
+            "mangledName": "$s8NetkiSDK35TransactionsLocalDataSourceProtocolP17getLocationStatusAA0iJ0OyKF",
+            "moduleName": "NetkiSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : NetkiSDK.TransactionsLocalDataSourceProtocol>",
+            "sugared_genericSig": "<Self where Self : NetkiSDK.TransactionsLocalDataSourceProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "throwing": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "hasLocation",
+            "printedName": "hasLocation()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK35TransactionsLocalDataSourceProtocolP11hasLocationSbyKF",
+            "mangledName": "$s8NetkiSDK35TransactionsLocalDataSourceProtocolP11hasLocationSbyKF",
             "moduleName": "NetkiSDK",
             "genericSig": "<τ_0_0 where τ_0_0 : NetkiSDK.TransactionsLocalDataSourceProtocol>",
             "sugared_genericSig": "<Self where Self : NetkiSDK.TransactionsLocalDataSourceProtocol>",
@@ -147604,6 +149307,69 @@
           },
           {
             "kind": "Function",
+            "name": "setLocationStatus",
+            "printedName": "setLocationStatus(status:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ResultInfo",
+                "printedName": "NetkiSDK.ResultInfo",
+                "usr": "s:8NetkiSDK10ResultInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LocationStatus",
+                "printedName": "NetkiSDK.LocationStatus",
+                "usr": "s:8NetkiSDK14LocationStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK22TransactionsRepositoryC17setLocationStatus6statusAA10ResultInfoVAA0fG0O_tF",
+            "mangledName": "$s8NetkiSDK22TransactionsRepositoryC17setLocationStatus6statusAA10ResultInfoVAA0fG0O_tF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getLocationStatus",
+            "printedName": "getLocationStatus()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationStatus",
+                "printedName": "NetkiSDK.LocationStatus",
+                "usr": "s:8NetkiSDK14LocationStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK22TransactionsRepositoryC17getLocationStatusAA0fG0OyF",
+            "mangledName": "$s8NetkiSDK22TransactionsRepositoryC17getLocationStatusAA0fG0OyF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "hasLocation",
+            "printedName": "hasLocation()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK22TransactionsRepositoryC11hasLocationSbyF",
+            "mangledName": "$s8NetkiSDK22TransactionsRepositoryC11hasLocationSbyF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
             "name": "setLivenessSettings",
             "printedName": "setLivenessSettings(enabled:)",
             "children": [
@@ -148231,6 +149997,87 @@
             "declKind": "Func",
             "usr": "s:8NetkiSDK30TransactionsRepositoryProtocolP11setLocation3lat3lonAA10ResultInfoVSS_SStF",
             "mangledName": "$s8NetkiSDK30TransactionsRepositoryProtocolP11setLocation3lat3lonAA10ResultInfoVSS_SStF",
+            "moduleName": "NetkiSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : NetkiSDK.TransactionsRepositoryProtocol>",
+            "sugared_genericSig": "<Self where Self : NetkiSDK.TransactionsRepositoryProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLocationStatus",
+            "printedName": "setLocationStatus(status:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ResultInfo",
+                "printedName": "NetkiSDK.ResultInfo",
+                "usr": "s:8NetkiSDK10ResultInfoV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "LocationStatus",
+                "printedName": "NetkiSDK.LocationStatus",
+                "usr": "s:8NetkiSDK14LocationStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK30TransactionsRepositoryProtocolP17setLocationStatus6statusAA10ResultInfoVAA0gH0O_tF",
+            "mangledName": "$s8NetkiSDK30TransactionsRepositoryProtocolP17setLocationStatus6statusAA10ResultInfoVAA0gH0O_tF",
+            "moduleName": "NetkiSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : NetkiSDK.TransactionsRepositoryProtocol>",
+            "sugared_genericSig": "<Self where Self : NetkiSDK.TransactionsRepositoryProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "getLocationStatus",
+            "printedName": "getLocationStatus()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "LocationStatus",
+                "printedName": "NetkiSDK.LocationStatus",
+                "usr": "s:8NetkiSDK14LocationStatusO"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK30TransactionsRepositoryProtocolP17getLocationStatusAA0gH0OyF",
+            "mangledName": "$s8NetkiSDK30TransactionsRepositoryProtocolP17getLocationStatusAA0gH0OyF",
+            "moduleName": "NetkiSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : NetkiSDK.TransactionsRepositoryProtocol>",
+            "sugared_genericSig": "<Self where Self : NetkiSDK.TransactionsRepositoryProtocol>",
+            "protocolReq": true,
+            "declAttributes": [
+              "RawDocComment"
+            ],
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "hasLocation",
+            "printedName": "hasLocation()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK30TransactionsRepositoryProtocolP11hasLocationSbyF",
+            "mangledName": "$s8NetkiSDK30TransactionsRepositoryProtocolP11hasLocationSbyF",
             "moduleName": "NetkiSDK",
             "genericSig": "<τ_0_0 where τ_0_0 : NetkiSDK.TransactionsRepositoryProtocol>",
             "sugared_genericSig": "<Self where Self : NetkiSDK.TransactionsRepositoryProtocol>",
@@ -175760,6 +177607,112 @@
           },
           {
             "kind": "Var",
+            "name": "locationStatus",
+            "printedName": "locationStatus",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@NetkiSDK@objc(cs)IdentityEntity(py)locationStatus",
+            "mangledName": "$s8NetkiSDK14IdentityEntityC14locationStatusSSSgvp",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "Dynamic",
+              "AccessControl",
+              "NSManaged",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@NetkiSDK@objc(cs)IdentityEntity(im)locationStatus",
+                "mangledName": "$s8NetkiSDK14IdentityEntityC14locationStatusSSSgvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@NetkiSDK@objc(cs)IdentityEntity(im)setLocationStatus:",
+                "mangledName": "$s8NetkiSDK14IdentityEntityC14locationStatusSSSgvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "lon",
             "printedName": "lon",
             "children": [
@@ -193401,49 +195354,49 @@
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Camera\/CameraViewController.swift",
       "kind": "StringLiteral",
-      "offset": 301,
+      "offset": 281,
       "length": 22,
       "value": "\"CameraViewController\""
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Camera\/CameraViewController.swift",
       "kind": "StringLiteral",
-      "offset": 995,
+      "offset": 975,
       "length": 15,
       "value": "\"session queue\""
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Camera\/CameraViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1102,
+      "offset": 1082,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Camera\/CameraViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1150,
+      "offset": 1130,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Camera\/CameraViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 1283,
+      "offset": 1263,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Camera\/CameraViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 2183,
+      "offset": 2163,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Camera\/CameraViewController.swift",
       "kind": "BooleanLiteral",
-      "offset": 31824,
+      "offset": 31843,
       "length": 4,
       "value": "true"
     },
@@ -194234,7 +196187,14 @@
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Model\/ErrorType.swift",
       "kind": "StringLiteral",
-      "offset": 555,
+      "offset": 563,
+      "length": 26,
+      "value": "\"CAMERA_PERMISSION_DENIED\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Model\/ErrorType.swift",
+      "kind": "StringLiteral",
+      "offset": 618,
       "length": 18,
       "value": "\"UNEXPECTED_ERROR\""
     },
@@ -194808,21 +196768,28 @@
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/ViewModel\/IdentificationViewModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 480,
+      "offset": 500,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/ViewModel\/IdentificationViewModel.swift",
       "kind": "Array",
-      "offset": 937,
+      "offset": 1064,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/ViewModel\/IdentificationViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 14716,
+      "offset": 1328,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/ViewModel\/IdentificationViewModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 16329,
       "length": 5,
       "value": "false"
     },
@@ -195184,6 +197151,97 @@
       "value": "true"
     },
     {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/LocationCollector.swift",
+      "kind": "IntegerLiteral",
+      "offset": 88,
+      "length": 2,
+      "value": "10"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/LocationCollector.swift",
+      "kind": "StringLiteral",
+      "offset": 460,
+      "length": 19,
+      "value": "\"LocationCollector\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/LocationCollector.swift",
+      "kind": "StringLiteral",
+      "offset": 523,
+      "length": 20,
+      "value": "\"com.netki.NetkiSDK\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/LocationCollector.swift",
+      "kind": "StringLiteral",
+      "offset": 555,
+      "length": 27,
+      "value": "\"IdentificationPermissions\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/LocationCollector.swift",
+      "kind": "BooleanLiteral",
+      "offset": 619,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/LocationCollector.swift",
+      "kind": "BooleanLiteral",
+      "offset": 653,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/LocationCollector.swift",
+      "kind": "BooleanLiteral",
+      "offset": 700,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/LocationCollector.swift",
+      "kind": "StringLiteral",
+      "offset": 1123,
+      "length": 37,
+      "value": "\"NSLocationWhenInUseUsageDescription\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/LocationStatus.swift",
+      "kind": "StringLiteral",
+      "offset": 165,
+      "length": 11,
+      "value": "\"collected\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/LocationStatus.swift",
+      "kind": "StringLiteral",
+      "offset": 201,
+      "length": 15,
+      "value": "\"host_provided\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/LocationStatus.swift",
+      "kind": "StringLiteral",
+      "offset": 235,
+      "length": 8,
+      "value": "\"denied\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/LocationStatus.swift",
+      "kind": "StringLiteral",
+      "offset": 267,
+      "length": 13,
+      "value": "\"unavailable\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/LocationStatus.swift",
+      "kind": "StringLiteral",
+      "offset": 305,
+      "length": 15,
+      "value": "\"not_requested\""
+    },
+    {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/Login.swift",
       "kind": "StringLiteral",
       "offset": 73,
@@ -195231,6 +197289,13 @@
       "offset": 7913,
       "length": 3,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Flow\/NavigationIdentification.swift",
+      "kind": "BooleanLiteral",
+      "offset": 494,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Component\/Impl\/NetkiSentry.swift",
