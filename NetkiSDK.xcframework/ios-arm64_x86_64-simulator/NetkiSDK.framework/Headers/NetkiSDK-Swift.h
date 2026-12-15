@@ -478,6 +478,8 @@ SWIFT_CLASS_NAMED("DocumentEntity")
 @property (nonatomic, copy) NSString * _Nullable qualityMetricsJson;
 @property (nonatomic, copy) NSString * _Nullable fraudDetectorsJson;
 @property (nonatomic, copy) NSString * _Nullable idDocumentMetricsJson;
+@property (nonatomic, copy) NSString * _Nullable livenessAlgorithm;
+@property (nonatomic, copy) NSString * _Nullable livenessFallbackReason;
 @property (nonatomic, copy) NSString * _Nullable livenessScore;
 @property (nonatomic, copy) NSString * _Nullable numberOfTries;
 @property (nonatomic, copy) NSString * _Nullable path;
@@ -1296,6 +1298,8 @@ SWIFT_CLASS_NAMED("DocumentEntity")
 @property (nonatomic, copy) NSString * _Nullable qualityMetricsJson;
 @property (nonatomic, copy) NSString * _Nullable fraudDetectorsJson;
 @property (nonatomic, copy) NSString * _Nullable idDocumentMetricsJson;
+@property (nonatomic, copy) NSString * _Nullable livenessAlgorithm;
+@property (nonatomic, copy) NSString * _Nullable livenessFallbackReason;
 @property (nonatomic, copy) NSString * _Nullable livenessScore;
 @property (nonatomic, copy) NSString * _Nullable numberOfTries;
 @property (nonatomic, copy) NSString * _Nullable path;

@@ -270,6 +270,14 @@ public enum IdType : Swift.String, Swift.Codable, Swift.CaseIterable {
     get
   }
 }
+public enum LivenessFallbackReason : Swift.String, Swift.Codable {
+  case hmsFailure
+  public init?(rawValue: Swift.String)
+  public typealias RawValue = Swift.String
+  public var rawValue: Swift.String {
+    get
+  }
+}
 public struct LivenessInformation : Swift.Codable {
   public var isLive: Swift.Bool?
   public var livenessScore: Swift.Float?
@@ -972,6 +980,14 @@ extension NetkiSDK.DocumentEntity {
     @objc set
   }
   @objc @NSManaged dynamic public var idDocumentMetricsJson: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var livenessAlgorithm: Swift.String? {
+    @objc get
+    @objc set
+  }
+  @objc @NSManaged dynamic public var livenessFallbackReason: Swift.String? {
     @objc get
     @objc set
   }
@@ -1805,6 +1821,9 @@ extension NetkiSDK.IdentificationView : Swift.Sendable {}
 extension NetkiSDK.IdType : Swift.Equatable {}
 extension NetkiSDK.IdType : Swift.Hashable {}
 extension NetkiSDK.IdType : Swift.RawRepresentable {}
+extension NetkiSDK.LivenessFallbackReason : Swift.Equatable {}
+extension NetkiSDK.LivenessFallbackReason : Swift.Hashable {}
+extension NetkiSDK.LivenessFallbackReason : Swift.RawRepresentable {}
 extension NetkiSDK.PictureType : Swift.Equatable {}
 extension NetkiSDK.PictureType : Swift.Hashable {}
 extension NetkiSDK.PictureType : Swift.RawRepresentable {}

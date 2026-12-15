@@ -77454,6 +77454,244 @@
           },
           {
             "kind": "Var",
+            "name": "livenessAlgorithm",
+            "printedName": "livenessAlgorithm",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK16IdentityDocumentV17livenessAlgorithmSSSgvp",
+            "mangledName": "$s8NetkiSDK16IdentityDocumentV17livenessAlgorithmSSSgvp",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 18,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK16IdentityDocumentV17livenessAlgorithmSSSgvg",
+                "mangledName": "$s8NetkiSDK16IdentityDocumentV17livenessAlgorithmSSSgvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK16IdentityDocumentV17livenessAlgorithmSSSgvs",
+                "mangledName": "$s8NetkiSDK16IdentityDocumentV17livenessAlgorithmSSSgvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK16IdentityDocumentV17livenessAlgorithmSSSgvM",
+                "mangledName": "$s8NetkiSDK16IdentityDocumentV17livenessAlgorithmSSSgvM",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "livenessFallbackReason",
+            "printedName": "livenessFallbackReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK16IdentityDocumentV22livenessFallbackReasonSSSgvp",
+            "mangledName": "$s8NetkiSDK16IdentityDocumentV22livenessFallbackReasonSSSgvp",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 19,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK16IdentityDocumentV22livenessFallbackReasonSSSgvg",
+                "mangledName": "$s8NetkiSDK16IdentityDocumentV22livenessFallbackReasonSSSgvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK16IdentityDocumentV22livenessFallbackReasonSSSgvs",
+                "mangledName": "$s8NetkiSDK16IdentityDocumentV22livenessFallbackReasonSSSgvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK16IdentityDocumentV22livenessFallbackReasonSSSgvM",
+                "mangledName": "$s8NetkiSDK16IdentityDocumentV22livenessFallbackReasonSSSgvM",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "livenessScore",
             "printedName": "livenessScore",
             "children": [
@@ -77480,7 +77718,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 18,
+            "fixedbinaryorder": 20,
             "hasStorage": true,
             "accessors": [
               {
@@ -77599,7 +77837,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 19,
+            "fixedbinaryorder": 21,
             "hasStorage": true,
             "accessors": [
               {
@@ -77718,7 +77956,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 20,
+            "fixedbinaryorder": 22,
             "hasStorage": true,
             "accessors": [
               {
@@ -77837,7 +78075,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 21,
+            "fixedbinaryorder": 23,
             "hasStorage": true,
             "accessors": [
               {
@@ -77956,7 +78194,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 22,
+            "fixedbinaryorder": 24,
             "hasStorage": true,
             "accessors": [
               {
@@ -78075,7 +78313,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 23,
+            "fixedbinaryorder": 25,
             "hasStorage": true,
             "accessors": [
               {
@@ -78194,7 +78432,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 24,
+            "fixedbinaryorder": 26,
             "hasStorage": true,
             "accessors": [
               {
@@ -78313,7 +78551,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 25,
+            "fixedbinaryorder": 27,
             "hasStorage": true,
             "accessors": [
               {
@@ -78432,7 +78670,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 26,
+            "fixedbinaryorder": 28,
             "hasStorage": true,
             "accessors": [
               {
@@ -78560,7 +78798,7 @@
               "HasStorage",
               "RawDocComment"
             ],
-            "fixedbinaryorder": 27,
+            "fixedbinaryorder": 29,
             "hasStorage": true,
             "accessors": [
               {
@@ -78695,7 +78933,7 @@
               "HasInitialValue",
               "HasStorage"
             ],
-            "fixedbinaryorder": 28,
+            "fixedbinaryorder": 30,
             "hasStorage": true,
             "accessors": [
               {
@@ -79325,6 +79563,82 @@
               },
               {
                 "kind": "Var",
+                "name": "livenessAlgorithm",
+                "printedName": "livenessAlgorithm",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(NetkiSDK.IdentityDocument.CodingKeys.Type) -> NetkiSDK.IdentityDocument.CodingKeys",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodingKeys",
+                        "printedName": "NetkiSDK.IdentityDocument.CodingKeys",
+                        "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "NetkiSDK.IdentityDocument.CodingKeys.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CodingKeys",
+                            "printedName": "NetkiSDK.IdentityDocument.CodingKeys",
+                            "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO17livenessAlgorithmyA2EmF",
+                "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO17livenessAlgorithmyA2EmF",
+                "moduleName": "NetkiSDK",
+                "fixedbinaryorder": 14
+              },
+              {
+                "kind": "Var",
+                "name": "livenessFallbackReason",
+                "printedName": "livenessFallbackReason",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(NetkiSDK.IdentityDocument.CodingKeys.Type) -> NetkiSDK.IdentityDocument.CodingKeys",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CodingKeys",
+                        "printedName": "NetkiSDK.IdentityDocument.CodingKeys",
+                        "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "NetkiSDK.IdentityDocument.CodingKeys.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "CodingKeys",
+                            "printedName": "NetkiSDK.IdentityDocument.CodingKeys",
+                            "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO22livenessFallbackReasonyA2EmF",
+                "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO22livenessFallbackReasonyA2EmF",
+                "moduleName": "NetkiSDK",
+                "fixedbinaryorder": 15
+              },
+              {
+                "kind": "Var",
                 "name": "livenessScore",
                 "printedName": "livenessScore",
                 "children": [
@@ -79359,7 +79673,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO13livenessScoreyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO13livenessScoreyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 14
+                "fixedbinaryorder": 16
               },
               {
                 "kind": "Var",
@@ -79397,7 +79711,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO6isLiveyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO6isLiveyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 15
+                "fixedbinaryorder": 17
               },
               {
                 "kind": "Var",
@@ -79435,7 +79749,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO14isLightCorrectyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO14isLightCorrectyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 16
+                "fixedbinaryorder": 18
               },
               {
                 "kind": "Var",
@@ -79473,7 +79787,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO14isGlareCorrectyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO14isGlareCorrectyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 17
+                "fixedbinaryorder": 19
               },
               {
                 "kind": "Var",
@@ -79511,7 +79825,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO13isBlurCorrectyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO13isBlurCorrectyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 18
+                "fixedbinaryorder": 20
               },
               {
                 "kind": "Var",
@@ -79549,7 +79863,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO14qualityMetricsyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO14qualityMetricsyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 19
+                "fixedbinaryorder": 21
               },
               {
                 "kind": "Var",
@@ -79587,7 +79901,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO29proceededWithValidationIssuesyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO29proceededWithValidationIssuesyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 20
+                "fixedbinaryorder": 22
               },
               {
                 "kind": "Var",
@@ -79625,7 +79939,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO24proceededWithIncorrectIdyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO24proceededWithIncorrectIdyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 21
+                "fixedbinaryorder": 23
               },
               {
                 "kind": "Var",
@@ -79663,7 +79977,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO02idD7MetricsyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO02idD7MetricsyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 22
+                "fixedbinaryorder": 24
               },
               {
                 "kind": "Var",
@@ -79701,7 +80015,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO14fraudDetectorsyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO14fraudDetectorsyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 23
+                "fixedbinaryorder": 25
               },
               {
                 "kind": "Var",
@@ -79739,7 +80053,7 @@
                 "usr": "s:8NetkiSDK16IdentityDocumentV10CodingKeysO14hasNfcPassportyA2EmF",
                 "mangledName": "$s8NetkiSDK16IdentityDocumentV10CodingKeysO14hasNfcPassportyA2EmF",
                 "moduleName": "NetkiSDK",
-                "fixedbinaryorder": 24
+                "fixedbinaryorder": 26
               },
               {
                 "kind": "Constructor",
@@ -80071,7 +80385,7 @@
           {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(documentId:identityId:localPath:document:documentType:idType:barcode:autoCapture:faceIdDetected:faceSelfieDetected:documentCentered:barcodeDetected:textMrzReadable:mrzData:nfcData:ePassportSkipReason:numberOfTries:livenessActionAttempts:livenessScore:isLive:isLightCorrect:isGlareCorrect:isBlurCorrect:qualityMetrics:proceededWithValidationIssues:proceededWithIncorrectId:idDocumentMetrics:fraudDetectors:hasNfcPassport:)",
+            "printedName": "init(documentId:identityId:localPath:document:documentType:idType:barcode:autoCapture:faceIdDetected:faceSelfieDetected:documentCentered:barcodeDetected:textMrzReadable:mrzData:nfcData:ePassportSkipReason:numberOfTries:livenessActionAttempts:livenessAlgorithm:livenessFallbackReason:livenessScore:isLive:isLightCorrect:isGlareCorrect:isBlurCorrect:qualityMetrics:proceededWithValidationIssues:proceededWithIncorrectId:idDocumentMetrics:fraudDetectors:hasNfcPassport:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -80382,6 +80696,36 @@
               {
                 "kind": "TypeNominal",
                 "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
                 "printedName": "Swift.Float?",
                 "children": [
                   {
@@ -80554,8 +80898,8 @@
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:8NetkiSDK16IdentityDocumentV10documentId08identityF09localPath0E00E4Type02idJ07barcode11autoCapture04faceF8Detected0o6SelfieP00E8Centered0lP015textMrzReadable7mrzData03nfcW019ePassportSkipReason13numberOfTries22livenessActionAttempts13livenessScore6isLive14isLightCorrect14isGlareCorrect13isBlurCorrect14qualityMetrics29proceededWithValidationIssues022proceededWithIncorrectF00kD7Metrics14fraudDetectors06hasNfcY0ACSSSg_A5_A5_A5_A5_A5_AA15BarcodeInternalVSgSbSgA9_A9_A9_A9_A9_AA0Y15ContentInternalVSgAA24EPassportContentInternalVSgA5_SiSgSaySDySSA9_GGSgSfSgA9_A9_A9_A9_AA21PictureQualityMetricsVSgA9_A9_AA07PicturefD7MetricsVSgSayAA20PictureFraudDetectorVGSgA9_tcfc",
-            "mangledName": "$s8NetkiSDK16IdentityDocumentV10documentId08identityF09localPath0E00E4Type02idJ07barcode11autoCapture04faceF8Detected0o6SelfieP00E8Centered0lP015textMrzReadable7mrzData03nfcW019ePassportSkipReason13numberOfTries22livenessActionAttempts13livenessScore6isLive14isLightCorrect14isGlareCorrect13isBlurCorrect14qualityMetrics29proceededWithValidationIssues022proceededWithIncorrectF00kD7Metrics14fraudDetectors06hasNfcY0ACSSSg_A5_A5_A5_A5_A5_AA15BarcodeInternalVSgSbSgA9_A9_A9_A9_A9_AA0Y15ContentInternalVSgAA24EPassportContentInternalVSgA5_SiSgSaySDySSA9_GGSgSfSgA9_A9_A9_A9_AA21PictureQualityMetricsVSgA9_A9_AA07PicturefD7MetricsVSgSayAA20PictureFraudDetectorVGSgA9_tcfc",
+            "usr": "s:8NetkiSDK16IdentityDocumentV10documentId08identityF09localPath0E00E4Type02idJ07barcode11autoCapture04faceF8Detected0o6SelfieP00E8Centered0lP015textMrzReadable7mrzData03nfcW019ePassportSkipReason13numberOfTries22livenessActionAttempts17livenessAlgorithm22livenessFallbackReason13livenessScore6isLive14isLightCorrect14isGlareCorrect13isBlurCorrect14qualityMetrics29proceededWithValidationIssues022proceededWithIncorrectF00kD7Metrics14fraudDetectors06hasNfcY0ACSSSg_A7_A7_A7_A7_A7_AA15BarcodeInternalVSgSbSgA11_A11_A11_A11_A11_AA0Y15ContentInternalVSgAA24EPassportContentInternalVSgA7_SiSgSaySDySSA11_GGSgA7_A7_SfSgA11_A11_A11_A11_AA21PictureQualityMetricsVSgA11_A11_AA07PicturefD7MetricsVSgSayAA20PictureFraudDetectorVGSgA11_tcfc",
+            "mangledName": "$s8NetkiSDK16IdentityDocumentV10documentId08identityF09localPath0E00E4Type02idJ07barcode11autoCapture04faceF8Detected0o6SelfieP00E8Centered0lP015textMrzReadable7mrzData03nfcW019ePassportSkipReason13numberOfTries22livenessActionAttempts17livenessAlgorithm22livenessFallbackReason13livenessScore6isLive14isLightCorrect14isGlareCorrect13isBlurCorrect14qualityMetrics29proceededWithValidationIssues022proceededWithIncorrectF00kD7Metrics14fraudDetectors06hasNfcY0ACSSSg_A7_A7_A7_A7_A7_AA15BarcodeInternalVSgSbSgA11_A11_A11_A11_A11_AA0Y15ContentInternalVSgAA24EPassportContentInternalVSgA7_SiSgSaySDySSA11_GGSgA7_A7_SfSgA11_A11_A11_A11_AA21PictureQualityMetricsVSgA11_A11_AA07PicturefD7MetricsVSgSayAA20PictureFraudDetectorVGSgA11_tcfc",
             "moduleName": "NetkiSDK",
             "implicit": true,
             "init_kind": "Designated"
@@ -90065,9 +90409,128 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "fallbackReason",
+            "printedName": "fallbackReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessFallbackReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessFallbackReason",
+                    "printedName": "NetkiSDK.LivenessFallbackReason",
+                    "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK8LivenessV14fallbackReasonAA0c8FallbackE0OSgvp",
+            "mangledName": "$s8NetkiSDK8LivenessV14fallbackReasonAA0c8FallbackE0OSgvp",
+            "moduleName": "NetkiSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 2,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "NetkiSDK.LivenessFallbackReason?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LivenessFallbackReason",
+                        "printedName": "NetkiSDK.LivenessFallbackReason",
+                        "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LivenessV14fallbackReasonAA0c8FallbackE0OSgvg",
+                "mangledName": "$s8NetkiSDK8LivenessV14fallbackReasonAA0c8FallbackE0OSgvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "NetkiSDK.LivenessFallbackReason?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LivenessFallbackReason",
+                        "printedName": "NetkiSDK.LivenessFallbackReason",
+                        "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LivenessV14fallbackReasonAA0c8FallbackE0OSgvs",
+                "mangledName": "$s8NetkiSDK8LivenessV14fallbackReasonAA0c8FallbackE0OSgvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK8LivenessV14fallbackReasonAA0c8FallbackE0OSgvM",
+                "mangledName": "$s8NetkiSDK8LivenessV14fallbackReasonAA0c8FallbackE0OSgvM",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
-            "printedName": "init(isEnabled:algorithm:)",
+            "printedName": "init(isEnabled:algorithm:fallbackReason:)",
             "children": [
               {
                 "kind": "TypeNominal",
@@ -90096,11 +90559,26 @@
                 ],
                 "hasDefaultArg": true,
                 "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessFallbackReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessFallbackReason",
+                    "printedName": "NetkiSDK.LivenessFallbackReason",
+                    "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
               }
             ],
             "declKind": "Constructor",
-            "usr": "s:8NetkiSDK8LivenessV9isEnabled9algorithmACSb_AA0C9AlgorithmOSgtcfc",
-            "mangledName": "$s8NetkiSDK8LivenessV9isEnabled9algorithmACSb_AA0C9AlgorithmOSgtcfc",
+            "usr": "s:8NetkiSDK8LivenessV9isEnabled9algorithm14fallbackReasonACSb_AA0C9AlgorithmOSgAA0c8FallbackH0OSgtcfc",
+            "mangledName": "$s8NetkiSDK8LivenessV9isEnabled9algorithm14fallbackReasonACSb_AA0C9AlgorithmOSgAA0c8FallbackH0OSgtcfc",
             "moduleName": "NetkiSDK",
             "implicit": true,
             "init_kind": "Designated"
@@ -90143,20 +90621,6 @@
             "printedName": "Escapable",
             "usr": "s:s9EscapableP",
             "mangledName": "$ss9EscapableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "Sendable",
-            "printedName": "Sendable",
-            "usr": "s:s8SendableP",
-            "mangledName": "$ss8SendableP"
-          },
-          {
-            "kind": "Conformance",
-            "name": "BitwiseCopyable",
-            "printedName": "BitwiseCopyable",
-            "usr": "s:s15BitwiseCopyableP",
-            "mangledName": "$ss15BitwiseCopyableP"
           }
         ]
       },
@@ -90597,52 +91061,53 @@
             "fixedbinaryorder": 1
           },
           {
-            "kind": "Function",
-            "name": "==",
-            "printedName": "==(_:_:)",
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Bool",
-                "printedName": "Swift.Bool",
-                "usr": "s:Sb"
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessAlgorithm?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessAlgorithm",
+                    "printedName": "NetkiSDK.LivenessAlgorithm",
+                    "usr": "s:8NetkiSDK17LivenessAlgorithmO"
+                  }
+                ],
+                "usr": "s:Sq"
               },
               {
                 "kind": "TypeNominal",
-                "name": "LivenessAlgorithm",
-                "printedName": "NetkiSDK.LivenessAlgorithm",
-                "usr": "s:8NetkiSDK17LivenessAlgorithmO"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "LivenessAlgorithm",
-                "printedName": "NetkiSDK.LivenessAlgorithm",
-                "usr": "s:8NetkiSDK17LivenessAlgorithmO"
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
               }
             ],
-            "declKind": "Func",
-            "usr": "s:8NetkiSDK17LivenessAlgorithmO2eeoiySbAC_ACtFZ",
-            "mangledName": "$s8NetkiSDK17LivenessAlgorithmO2eeoiySbAC_ACtFZ",
+            "declKind": "Constructor",
+            "usr": "s:8NetkiSDK17LivenessAlgorithmO8rawValueACSgSS_tcfc",
+            "mangledName": "$s8NetkiSDK17LivenessAlgorithmO8rawValueACSgSS_tcfc",
             "moduleName": "NetkiSDK",
-            "static": true,
             "implicit": true,
-            "funcSelfKind": "NonMutating"
+            "init_kind": "Designated"
           },
           {
             "kind": "Var",
-            "name": "hashValue",
-            "printedName": "hashValue",
+            "name": "rawValue",
+            "printedName": "rawValue",
             "children": [
               {
                 "kind": "TypeNominal",
-                "name": "Int",
-                "printedName": "Swift.Int",
-                "usr": "s:Si"
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
               }
             ],
             "declKind": "Var",
-            "usr": "s:8NetkiSDK17LivenessAlgorithmO9hashValueSivp",
-            "mangledName": "$s8NetkiSDK17LivenessAlgorithmO9hashValueSivp",
+            "usr": "s:8NetkiSDK17LivenessAlgorithmO8rawValueSSvp",
+            "mangledName": "$s8NetkiSDK17LivenessAlgorithmO8rawValueSSvp",
             "moduleName": "NetkiSDK",
             "implicit": true,
             "accessors": [
@@ -90653,101 +91118,26 @@
                 "children": [
                   {
                     "kind": "TypeNominal",
-                    "name": "Int",
-                    "printedName": "Swift.Int",
-                    "usr": "s:Si"
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
                   }
                 ],
                 "declKind": "Accessor",
-                "usr": "s:8NetkiSDK17LivenessAlgorithmO9hashValueSivg",
-                "mangledName": "$s8NetkiSDK17LivenessAlgorithmO9hashValueSivg",
+                "usr": "s:8NetkiSDK17LivenessAlgorithmO8rawValueSSvg",
+                "mangledName": "$s8NetkiSDK17LivenessAlgorithmO8rawValueSSvg",
                 "moduleName": "NetkiSDK",
                 "implicit": true,
                 "accessorKind": "get"
               }
             ]
-          },
-          {
-            "kind": "Function",
-            "name": "hash",
-            "printedName": "hash(into:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Hasher",
-                "printedName": "Swift.Hasher",
-                "paramValueOwnership": "InOut",
-                "usr": "s:s6HasherV"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:8NetkiSDK17LivenessAlgorithmO4hash4intoys6HasherVz_tF",
-            "mangledName": "$s8NetkiSDK17LivenessAlgorithmO4hash4intoys6HasherVz_tF",
-            "moduleName": "NetkiSDK",
-            "implicit": true,
-            "funcSelfKind": "NonMutating"
-          },
-          {
-            "kind": "Constructor",
-            "name": "init",
-            "printedName": "init(from:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "LivenessAlgorithm",
-                "printedName": "NetkiSDK.LivenessAlgorithm",
-                "usr": "s:8NetkiSDK17LivenessAlgorithmO"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Decoder",
-                "printedName": "any Swift.Decoder",
-                "usr": "s:s7DecoderP"
-              }
-            ],
-            "declKind": "Constructor",
-            "usr": "s:8NetkiSDK17LivenessAlgorithmO4fromACs7Decoder_p_tKcfc",
-            "mangledName": "$s8NetkiSDK17LivenessAlgorithmO4fromACs7Decoder_p_tKcfc",
-            "moduleName": "NetkiSDK",
-            "implicit": true,
-            "throwing": true,
-            "init_kind": "Designated"
-          },
-          {
-            "kind": "Function",
-            "name": "encode",
-            "printedName": "encode(to:)",
-            "children": [
-              {
-                "kind": "TypeNominal",
-                "name": "Void",
-                "printedName": "()"
-              },
-              {
-                "kind": "TypeNominal",
-                "name": "Encoder",
-                "printedName": "any Swift.Encoder",
-                "usr": "s:s7EncoderP"
-              }
-            ],
-            "declKind": "Func",
-            "usr": "s:8NetkiSDK17LivenessAlgorithmO6encode2toys7Encoder_p_tKF",
-            "mangledName": "$s8NetkiSDK17LivenessAlgorithmO6encode2toys7Encoder_p_tKF",
-            "moduleName": "NetkiSDK",
-            "implicit": true,
-            "throwing": true,
-            "funcSelfKind": "NonMutating"
           }
         ],
         "declKind": "Enum",
         "usr": "s:8NetkiSDK17LivenessAlgorithmO",
         "mangledName": "$s8NetkiSDK17LivenessAlgorithmO",
         "moduleName": "NetkiSDK",
+        "enumRawTypeName": "String",
         "isEnumExhaustive": true,
         "conformances": [
           {
@@ -90777,6 +91167,28 @@
             "printedName": "Hashable",
             "usr": "s:SH",
             "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
           },
           {
             "kind": "Conformance",
@@ -91766,6 +92178,203 @@
             "printedName": "Sendable",
             "usr": "s:s8SendableP",
             "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "NetkiSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "LivenessFallbackReason",
+        "printedName": "LivenessFallbackReason",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "hmsFailure",
+            "printedName": "hmsFailure",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(NetkiSDK.LivenessFallbackReason.Type) -> NetkiSDK.LivenessFallbackReason",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessFallbackReason",
+                    "printedName": "NetkiSDK.LivenessFallbackReason",
+                    "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "NetkiSDK.LivenessFallbackReason.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LivenessFallbackReason",
+                        "printedName": "NetkiSDK.LivenessFallbackReason",
+                        "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:8NetkiSDK22LivenessFallbackReasonO10hmsFailureyA2CmF",
+            "mangledName": "$s8NetkiSDK22LivenessFallbackReasonO10hmsFailureyA2CmF",
+            "moduleName": "NetkiSDK"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(rawValue:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessFallbackReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessFallbackReason",
+                    "printedName": "NetkiSDK.LivenessFallbackReason",
+                    "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:8NetkiSDK22LivenessFallbackReasonO8rawValueACSgSS_tcfc",
+            "mangledName": "$s8NetkiSDK22LivenessFallbackReasonO8rawValueACSgSS_tcfc",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Var",
+            "name": "rawValue",
+            "printedName": "rawValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK22LivenessFallbackReasonO8rawValueSSvp",
+            "mangledName": "$s8NetkiSDK22LivenessFallbackReasonO8rawValueSSvp",
+            "moduleName": "NetkiSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK22LivenessFallbackReasonO8rawValueSSvg",
+                "mangledName": "$s8NetkiSDK22LivenessFallbackReasonO8rawValueSSvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Enum",
+        "usr": "s:8NetkiSDK22LivenessFallbackReasonO",
+        "mangledName": "$s8NetkiSDK22LivenessFallbackReasonO",
+        "moduleName": "NetkiSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "enumRawTypeName": "String",
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "RawRepresentable",
+            "printedName": "RawRepresentable",
+            "children": [
+              {
+                "kind": "TypeWitness",
+                "name": "RawValue",
+                "printedName": "RawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ]
+              }
+            ],
+            "usr": "s:SY",
+            "mangledName": "$sSY"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
           }
         ]
       },
@@ -119109,6 +119718,39 @@
           },
           {
             "kind": "Var",
+            "name": "_livenessFallbackReason",
+            "printedName": "_livenessFallbackReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessFallbackReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessFallbackReason",
+                    "printedName": "NetkiSDK.LivenessFallbackReason",
+                    "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK15PictureMetadataC23_livenessFallbackReason33_1E2717B0E2F5B7037551448F7F81C3F2LLAA08LivenessfG0OSgvp",
+            "mangledName": "$s8NetkiSDK15PictureMetadataC23_livenessFallbackReason33_1E2717B0E2F5B7037551448F7F81C3F2LLAA08LivenessfG0OSgvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 11,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
             "name": "_livenessActionAttempts",
             "printedName": "_livenessActionAttempts",
             "children": [
@@ -119159,7 +119801,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 11,
+            "fixedbinaryorder": 12,
             "hasStorage": true
           },
           {
@@ -119184,7 +119826,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 12,
+            "fixedbinaryorder": 13,
             "hasStorage": true
           },
           {
@@ -119217,7 +119859,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 13,
+            "fixedbinaryorder": 14,
             "hasStorage": true
           },
           {
@@ -119250,7 +119892,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 14,
+            "fixedbinaryorder": 15,
             "hasStorage": true
           },
           {
@@ -119283,7 +119925,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 15,
+            "fixedbinaryorder": 16,
             "hasStorage": true
           },
           {
@@ -119316,7 +119958,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 16,
+            "fixedbinaryorder": 17,
             "hasStorage": true
           },
           {
@@ -119349,7 +119991,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 17,
+            "fixedbinaryorder": 18,
             "hasStorage": true
           },
           {
@@ -119382,7 +120024,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 18,
+            "fixedbinaryorder": 19,
             "hasStorage": true
           },
           {
@@ -119415,7 +120057,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 19,
+            "fixedbinaryorder": 20,
             "hasStorage": true
           },
           {
@@ -119448,7 +120090,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 20,
+            "fixedbinaryorder": 21,
             "hasStorage": true
           },
           {
@@ -119481,7 +120123,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 21,
+            "fixedbinaryorder": 22,
             "hasStorage": true
           },
           {
@@ -119514,7 +120156,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 22,
+            "fixedbinaryorder": 23,
             "hasStorage": true
           },
           {
@@ -119547,7 +120189,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 23,
+            "fixedbinaryorder": 24,
             "hasStorage": true
           },
           {
@@ -119580,7 +120222,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 24,
+            "fixedbinaryorder": 25,
             "hasStorage": true
           },
           {
@@ -119613,7 +120255,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 25,
+            "fixedbinaryorder": 26,
             "hasStorage": true
           },
           {
@@ -119646,7 +120288,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 26,
+            "fixedbinaryorder": 27,
             "hasStorage": true
           },
           {
@@ -119679,7 +120321,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 27,
+            "fixedbinaryorder": 28,
             "hasStorage": true
           },
           {
@@ -119712,7 +120354,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 28,
+            "fixedbinaryorder": 29,
             "hasStorage": true
           },
           {
@@ -119753,7 +120395,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 29,
+            "fixedbinaryorder": 30,
             "hasStorage": true
           },
           {
@@ -120372,6 +121014,64 @@
                 "declKind": "Accessor",
                 "usr": "s:8NetkiSDK15PictureMetadataC17livenessAlgorithmAA08LivenessF0OSgvg",
                 "mangledName": "$s8NetkiSDK15PictureMetadataC17livenessAlgorithmAA08LivenessF0OSgvg",
+                "moduleName": "NetkiSDK",
+                "isOpen": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "livenessFallbackReason",
+            "printedName": "livenessFallbackReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessFallbackReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessFallbackReason",
+                    "printedName": "NetkiSDK.LivenessFallbackReason",
+                    "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK15PictureMetadataC22livenessFallbackReasonAA08LivenessfG0OSgvp",
+            "mangledName": "$s8NetkiSDK15PictureMetadataC22livenessFallbackReasonAA08LivenessfG0OSgvp",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "NetkiSDK.LivenessFallbackReason?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "LivenessFallbackReason",
+                        "printedName": "NetkiSDK.LivenessFallbackReason",
+                        "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8NetkiSDK15PictureMetadataC22livenessFallbackReasonAA08LivenessfG0OSgvg",
+                "mangledName": "$s8NetkiSDK15PictureMetadataC22livenessFallbackReasonAA08LivenessfG0OSgvg",
                 "moduleName": "NetkiSDK",
                 "isOpen": true,
                 "accessorKind": "get"
@@ -121895,6 +122595,41 @@
             "declKind": "Func",
             "usr": "s:8NetkiSDK15PictureMetadataC20setLivenessAlgorithmyyAA0fG0OSgF",
             "mangledName": "$s8NetkiSDK15PictureMetadataC20setLivenessAlgorithmyyAA0fG0OSgF",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "setLivenessFallbackReason",
+            "printedName": "setLivenessFallbackReason(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessFallbackReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessFallbackReason",
+                    "printedName": "NetkiSDK.LivenessFallbackReason",
+                    "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8NetkiSDK15PictureMetadataC25setLivenessFallbackReasonyyAA0fgH0OSgF",
+            "mangledName": "$s8NetkiSDK15PictureMetadataC25setLivenessFallbackReasonyyAA0fgH0OSgF",
             "moduleName": "NetkiSDK",
             "isOpen": true,
             "declAttributes": [
@@ -148848,6 +149583,72 @@
           },
           {
             "kind": "Var",
+            "name": "livenessAlgorithm",
+            "printedName": "livenessAlgorithm",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessAlgorithm?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessAlgorithm",
+                    "printedName": "NetkiSDK.LivenessAlgorithm",
+                    "usr": "s:8NetkiSDK17LivenessAlgorithmO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK22TransactionsRepositoryC17livenessAlgorithm33_F3C9BEB949A99DB36A0A89E79AD8A987LLAA08LivenessF0OSgvp",
+            "mangledName": "$s8NetkiSDK22TransactionsRepositoryC17livenessAlgorithm33_F3C9BEB949A99DB36A0A89E79AD8A987LLAA08LivenessF0OSgvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 7,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "livenessFallbackReason",
+            "printedName": "livenessFallbackReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "NetkiSDK.LivenessFallbackReason?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "LivenessFallbackReason",
+                    "printedName": "NetkiSDK.LivenessFallbackReason",
+                    "usr": "s:8NetkiSDK22LivenessFallbackReasonO"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8NetkiSDK22TransactionsRepositoryC22livenessFallbackReason33_F3C9BEB949A99DB36A0A89E79AD8A987LLAA08LivenessfG0OSgvp",
+            "mangledName": "$s8NetkiSDK22TransactionsRepositoryC22livenessFallbackReason33_F3C9BEB949A99DB36A0A89E79AD8A987LLAA08LivenessfG0OSgvp",
+            "moduleName": "NetkiSDK",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 8,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
             "name": "TAG",
             "printedName": "TAG",
             "children": [
@@ -148869,7 +149670,7 @@
               "HasStorage",
               "AccessControl"
             ],
-            "fixedbinaryorder": 7,
+            "fixedbinaryorder": 9,
             "isLet": true,
             "hasStorage": true
           },
@@ -170360,6 +171161,218 @@
                 "declKind": "Accessor",
                 "usr": "c:@CM@NetkiSDK@objc(cs)DocumentEntity(im)setIdDocumentMetricsJson:",
                 "mangledName": "$s8NetkiSDK14DocumentEntityC02idC11MetricsJsonSSSgvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "livenessAlgorithm",
+            "printedName": "livenessAlgorithm",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@NetkiSDK@objc(cs)DocumentEntity(py)livenessAlgorithm",
+            "mangledName": "$s8NetkiSDK14DocumentEntityC17livenessAlgorithmSSSgvp",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "Dynamic",
+              "AccessControl",
+              "NSManaged",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@NetkiSDK@objc(cs)DocumentEntity(im)livenessAlgorithm",
+                "mangledName": "$s8NetkiSDK14DocumentEntityC17livenessAlgorithmSSSgvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@NetkiSDK@objc(cs)DocumentEntity(im)setLivenessAlgorithm:",
+                "mangledName": "$s8NetkiSDK14DocumentEntityC17livenessAlgorithmSSSgvs",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "set"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "livenessFallbackReason",
+            "printedName": "livenessFallbackReason",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@CM@NetkiSDK@objc(cs)DocumentEntity(py)livenessFallbackReason",
+            "mangledName": "$s8NetkiSDK14DocumentEntityC22livenessFallbackReasonSSSgvp",
+            "moduleName": "NetkiSDK",
+            "isOpen": true,
+            "declAttributes": [
+              "Dynamic",
+              "AccessControl",
+              "NSManaged",
+              "ObjC"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@NetkiSDK@objc(cs)DocumentEntity(im)livenessFallbackReason",
+                "mangledName": "$s8NetkiSDK14DocumentEntityC22livenessFallbackReasonSSSgvg",
+                "moduleName": "NetkiSDK",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@CM@NetkiSDK@objc(cs)DocumentEntity(im)setLivenessFallbackReason:",
+                "mangledName": "$s8NetkiSDK14DocumentEntityC22livenessFallbackReasonSSSgvs",
                 "moduleName": "NetkiSDK",
                 "implicit": true,
                 "isOpen": true,
@@ -196796,21 +197809,21 @@
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/IdentityDocument.swift",
       "kind": "StringLiteral",
-      "offset": 1707,
+      "offset": 1794,
       "length": 23,
       "value": "\"epassport_skip_reason\""
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/IdentityDocument.swift",
       "kind": "StringLiteral",
-      "offset": 1898,
+      "offset": 2044,
       "length": 17,
       "value": "\"is_blur_correct\""
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/IdentityDocument.swift",
       "kind": "StringLiteral",
-      "offset": 1942,
+      "offset": 2088,
       "length": 17,
       "value": "\"quality_metrics\""
     },
@@ -196939,6 +197952,20 @@
       "offset": 157,
       "length": 16,
       "value": "\"turn_left_face\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/Data\/LivenessAlgorithm.swift",
+      "kind": "StringLiteral",
+      "offset": 80,
+      "length": 9,
+      "value": "\"default\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/Data\/LivenessAlgorithm.swift",
+      "kind": "StringLiteral",
+      "offset": 108,
+      "length": 8,
+      "value": "\"huawei\""
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/View\/Camera\/View\/V2\/LivenessAlignGlow.swift",
@@ -197079,6 +198106,13 @@
       "offset": 2041,
       "length": 1,
       "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/Model\/LivenessFallbackReason.swift",
+      "kind": "StringLiteral",
+      "offset": 95,
+      "length": 13,
+      "value": "\"hms_failure\""
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/Processor\/Impl\/LivenessProcessor.swift",
@@ -197678,14 +198712,14 @@
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/Data\/PictureMetadata.swift",
       "kind": "Array",
-      "offset": 661,
+      "offset": 732,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Identification\/Data\/PictureMetadata.swift",
       "kind": "IntegerLiteral",
-      "offset": 715,
+      "offset": 786,
       "length": 1,
       "value": "0"
     },
@@ -198154,21 +199188,21 @@
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/impl\/TransactionsRepository.swift",
       "kind": "StringLiteral",
-      "offset": 603,
+      "offset": 733,
       "length": 24,
       "value": "\"TransactionsRepository\""
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/impl\/TransactionsRepository.swift",
       "kind": "Dictionary",
-      "offset": 16841,
+      "offset": 17456,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/onboardid-ios\/onboardid-ios\/NetkiSDK\/Classes\/Data\/Transactions\/impl\/TransactionsRepository.swift",
       "kind": "Dictionary",
-      "offset": 17199,
+      "offset": 17814,
       "length": 3,
       "value": "[]"
     },
